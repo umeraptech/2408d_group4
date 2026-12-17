@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Reports - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Reports</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html"><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html"><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html"><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html"><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html" active><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html"><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Reports<small>Analytics & insights</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Reports &amp; Analytics</h1><p>Insights on occupancy, revenue, demand.</p></div>
+                <div class="actions">
+                    <select class="ls-input"><option>Last 30 days</option><option>Last 7 days</option><option>This quarter</option><option>This year</option></select>
+                    <button class="ls-btn outline"><i class="bi bi-download"></i> Export PDF</button>
+                </div>
+            </div>
+
+            <div class="ls-kpi-grid"><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">RevPAR</span><span class="kpi-icon"><i class="bi bi-graph-up-arrow"></i></span></div>
+            <div class="kpi-value">$438</div>
+            <div class="kpi-meta"><span class="up">&#9650; +8.2%</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">ADR</span><span class="kpi-icon"><i class="bi bi-currency-dollar"></i></span></div>
+            <div class="kpi-value">$532</div>
+            <div class="kpi-meta"><span class="up">&#9650; +3.2%</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Occupancy</span><span class="kpi-icon"><i class="bi bi-door-open"></i></span></div>
+            <div class="kpi-value">82%</div>
+            <div class="kpi-meta"><span class="up">&#9650; +6.1%</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">GOPPAR</span><span class="kpi-icon"><i class="bi bi-cash-coin"></i></span></div>
+            <div class="kpi-value">$298</div>
+            <div class="kpi-meta"><span class="up">&#9650; +11.4%</span> vs last month</div>
+        </div></div>
+
+            <div class="row g-4" style="margin-top:22px;">
+                <div class="col-lg-8">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Monthly revenue 2025</h3><div class="tools"><a href="#">Detail</a></div></div>
+                        <div class="bar-chart" style="height:220px;padding-top:30px;padding-bottom:30px;">
+                            <div class="bar" data-label="Jan" data-val="$610k" style="height:55%;"></div>
+                            <div class="bar" data-label="Feb" data-val="$680k" style="height:60%;"></div>
+                            <div class="bar" data-label="Mar" data-val="$720k" style="height:64%;"></div>
+                            <div class="bar" data-label="Apr" data-val="$780k" style="height:70%;"></div>
+                            <div class="bar" data-label="May" data-val="$820k" style="height:74%;"></div>
+                            <div class="bar" data-label="Jun" data-val="$910k" style="height:82%;"></div>
+                            <div class="bar" data-label="Jul" data-val="$950k" style="height:86%;"></div>
+                            <div class="bar" data-label="Aug" data-val="$980k" style="height:88%;"></div>
+                            <div class="bar" data-label="Sep" data-val="$880k" style="height:78%;"></div>
+                            <div class="bar" data-label="Oct" data-val="$890k" style="height:80%;"></div>
+                            <div class="bar" data-label="Nov" data-val="$920k" style="height:84%;"></div>
+                            <div class="bar" data-label="Dec" data-val="$982k" style="height:90%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Top room types</h3></div>
+                        <div style="font-size:13px;">
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Deluxe King</span><strong>42%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Executive Suite</span><strong>24%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Deluxe Twin</span><strong>14%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Royal Suite</span><strong>12%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;"><span>Villa</span><strong>8%</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4" style="margin-top:22px;">
+                <div class="col-lg-6">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Booking sources</h3></div>
+                        <div style="font-size:13px;">
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Direct website</span><strong>48%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Booking.com</span><strong>22%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Expedia</span><strong>14%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Travel agent</span><strong>10%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;"><span>Walk-in</span><strong>6%</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Guest demographics</h3></div>
+                        <div style="font-size:13px;">
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>USA &amp; Canada</span><strong>38%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Europe</span><strong>32%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Asia Pacific</span><strong>22%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--ls-line);"><span>Middle East</span><strong>6%</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;"><span>Other</span><strong>2%</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

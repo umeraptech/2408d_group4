@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Feedback - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Feedback</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html"><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html"><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html"><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html"><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html" active><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html"><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html"><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Feedback<small>Ratings & reviews</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Guest Feedback</h1><p>Ratings, reviews &amp; sentiment across stays.</p></div>
+                <div class="actions">
+                    <button class="ls-btn outline"><i class="bi bi-download"></i> Export</button>
+                </div>
+            </div>
+
+            <div class="ls-kpi-grid"><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Rating</span><span class="kpi-icon"><i class="bi bi-star-fill"></i></span></div>
+            <div class="kpi-value">4.7</div>
+            <div class="kpi-meta"><span class="up">&#9650; +0.2 vs last</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Reviews (MTD)</span><span class="kpi-icon"><i class="bi bi-chat-quote"></i></span></div>
+            <div class="kpi-value">384</div>
+            <div class="kpi-meta"><span class="up">&#9650; 92% responded</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Positive Sentiment</span><span class="kpi-icon"><i class="bi bi-emoji-smile"></i></span></div>
+            <div class="kpi-value">88%</div>
+            <div class="kpi-meta"><span class="up">&#9650; +4%</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Negative</span><span class="kpi-icon"><i class="bi bi-emoji-frown"></i></span></div>
+            <div class="kpi-value">4%</div>
+            <div class="kpi-meta"><span class="up">&#9650; -1%</span> vs last month</div>
+        </div></div>
+
+            <div class="row g-4" style="margin-top:22px;">
+                <div class="col-lg-5">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Rating breakdown</h3></div>
+                        <div style="font-size:13px;">
+                            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;"><strong style="width:30px;">5&#9733;</strong><div style="flex:1;height:10px;background:var(--ls-cream);border-radius:5px;overflow:hidden;"><div style="width:78%;height:100%;background:var(--ls-gold);"></div></div><strong>78%</strong></div>
+                            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;"><strong style="width:30px;">4&#9733;</strong><div style="flex:1;height:10px;background:var(--ls-cream);border-radius:5px;overflow:hidden;"><div style="width:16%;height:100%;background:var(--ls-gold-soft);"></div></div><strong>16%</strong></div>
+                            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;"><strong style="width:30px;">3&#9733;</strong><div style="flex:1;height:10px;background:var(--ls-cream);border-radius:5px;overflow:hidden;"><div style="width:4%;height:100%;background:#f0ad4e;"></div></div><strong>4%</strong></div>
+                            <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;"><strong style="width:30px;">2&#9733;</strong><div style="flex:1;height:10px;background:var(--ls-cream);border-radius:5px;overflow:hidden;"><div style="width:1%;height:100%;background:#c0392b;"></div></div><strong>1%</strong></div>
+                            <div style="display:flex;align-items:center;gap:10px;"><strong style="width:30px;">1&#9733;</strong><div style="flex:1;height:10px;background:var(--ls-cream);border-radius:5px;overflow:hidden;"><div style="width:1%;height:100%;background:#c0392b;"></div></div><strong>1%</strong></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Recent reviews</h3></div>
+                        <div style="border-bottom:1px solid var(--ls-line);padding-bottom:14px;margin-bottom:14px;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                                <strong>Sarah Bennett</strong> <span class="ls-badge gold">Gold Member</span>
+                                <span style="color:#c9a96a;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            </div>
+                            <p style="font-size:13px;color:#555;">"The Royal Suite was breathtaking and the butler service was flawless. Spa ritual was the highlight of our stay."</p>
+                            <small style="color:#8a8f99;">Royal Suite - 18 Dec 2025</small>
+                        </div>
+                        <div style="border-bottom:1px solid var(--ls-line);padding-bottom:14px;margin-bottom:14px;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                                <strong>James Liu</strong> <span class="ls-badge info">Platinum</span>
+                                <span style="color:#c9a96a;">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+                            </div>
+                            <p style="font-size:13px;color:#555;">"Excellent as always. The Aurum dinner was exceptional. Minibar pricing is steep though."</p>
+                            <small style="color:#8a8f99;">Executive Suite - 11 Dec 2025</small>
+                        </div>
+                        <div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                                <strong>Maria Rossi</strong> <span class="ls-badge gold">Gold</span>
+                                <span style="color:#c9a96a;">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            </div>
+                            <p style="font-size:13px;color:#555;">"Breakfast on the terrace was magical. Concierge arranged an early check-in seamlessly."</p>
+                            <small style="color:#8a8f99;">Deluxe Twin - 10 Dec 2025</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 90" width="270" height="90" font-family="Montserrat, Arial, sans-serif">
+  <!-- LuxuryStay Hospitality wordmark - dark version (for sticky/light header) -->
+  <g fill="#24262d">
+    <text x="10" y="46" font-size="26" font-weight="700" letter-spacing="0.5">
+      Luxury<tspan fill="#978667">Stay</tspan>
+    </text>
+    <text x="12" y="66" font-size="9" font-weight="400" letter-spacing="4" fill="#978667">HOSPITALITY</text>
+    <line x1="12" y1="71" x2="55" y2="71" stroke="#978667" stroke-width="1"/>
+  </g>
+</svg>

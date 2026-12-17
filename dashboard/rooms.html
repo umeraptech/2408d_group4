@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Rooms - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Rooms</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html" active><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html"><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html"><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html"><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html"><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html"><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Rooms<small>Inventory & status</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Room Inventory</h1><p>Manage room types, status &amp; pricing.</p></div>
+                <div class="actions">
+                    <button class="ls-btn outline"><i class="bi bi-grid"></i> Floor view</button>
+                    <button class="ls-btn gold"><i class="bi bi-plus-lg"></i> Add Room</button>
+                </div>
+            </div>
+
+            <div class="ls-kpi-grid"><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Total Rooms</span><span class="kpi-icon"><i class="bi bi-door-closed"></i></span></div>
+            <div class="kpi-value">184</div>
+            <div class="kpi-meta"><span class="up">&#9650; across 6 floors</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Available Now</span><span class="kpi-icon"><i class="bi bi-door-open"></i></span></div>
+            <div class="kpi-value">37</div>
+            <div class="kpi-meta"><span class="up">&#9650; ready to assign</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Occupied</span><span class="kpi-icon"><i class="bi bi-key"></i></span></div>
+            <div class="kpi-value">114</div>
+            <div class="kpi-meta"><span class="up">&#9650; 62% occupancy</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Out of Service</span><span class="kpi-icon"><i class="bi bi-tools"></i></span></div>
+            <div class="kpi-value">8</div>
+            <div class="kpi-meta"><span class="down">&#9660; 4 cleaning / 4 maintenance</span> vs last month</div>
+        </div></div>
+
+            <div class="ls-filter" style="margin-top:22px;">
+                <input class="ls-input" placeholder="Search room number">
+                <select class="ls-input"><option>All Types</option><option>Deluxe</option><option>Suite</option><option>Royal</option><option>Villa</option></select>
+                <select class="ls-input"><option>All Status</option><option>Available</option><option>Occupied</option><option>Cleaning</option><option>Maintenance</option></select>
+                <select class="ls-input"><option>All Floors</option><option>Floor 1</option><option>Floor 2</option><option>Floor 3</option></select>
+            </div>
+
+            <div class="ls-card" style="padding:0;">
+                <table class="ls-table">
+                    <thead><tr><th>Room #</th><th>Type</th><th>Floor</th><th>Rate / night</th><th>Capacity</th><th>Bed</th><th>Status</th><th></th></tr></thead>
+                    <tbody>
+                        <tr><td>101</td><td>Deluxe King</td><td>1</td><td>$420</td><td>2</td><td>1 King</td><td><span class="ls-badge success">Available</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>105</td><td>Deluxe King</td><td>1</td><td>$420</td><td>2</td><td>1 King</td><td><span class="ls-badge warning">Cleaning</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>208</td><td>Deluxe Twin</td><td>2</td><td>$380</td><td>2</td><td>2 Single</td><td><span class="ls-badge danger">Maintenance</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>318</td><td>Deluxe King</td><td>3</td><td>$420</td><td>2</td><td>1 King</td><td><span class="ls-badge info">Occupied</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>412</td><td>Executive Suite</td><td>4</td><td>$680</td><td>3</td><td>King + Sofa</td><td><span class="ls-badge warning">Cleaning</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>501</td><td>Royal Suite</td><td>5</td><td>$1,250</td><td>4</td><td>King + Lounge</td><td><span class="ls-badge success">Available</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>502</td><td>Royal Suite</td><td>5</td><td>$1,250</td><td>4</td><td>King + Lounge</td><td><span class="ls-badge success">Available</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                        <tr><td>P1</td><td>Presidential Villa</td><td>G</td><td>$1,800</td><td>6</td><td>2 Bedrooms</td><td><span class="ls-badge success">Available</span></td><td><a href="#" class="ls-btn ghost sm">Edit</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

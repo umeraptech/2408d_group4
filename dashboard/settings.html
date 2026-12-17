@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Settings - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Settings</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html"><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html"><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html"><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html"><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html"><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html" active><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Settings<small>System configuration</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>System Settings</h1><p>Configure property, policies, users &amp; integrations.</p></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3">
+                    <div class="ls-card" style="padding:0;">
+                        <div class="ls-nav" style="padding:8px 0;">
+                            <a href="#property" class="active"><i class="bi bi-building"></i> Property</a>
+                            <a href="#policies"><i class="bi bi-shield"></i> Policies</a>
+                            <a href="#taxes"><i class="bi bi-percent"></i> Taxes &amp; Fees</a>
+                            <a href="#users"><i class="bi bi-people"></i> Users &amp; Roles</a>
+                            <a href="#integrations"><i class="bi bi-plug"></i> Integrations</a>
+                            <a href="#notifications"><i class="bi bi-bell"></i> Notifications</a>
+                            <a href="#backup"><i class="bi bi-cloud-arrow-up"></i> Backup</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-9">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3><i class="bi bi-building text-gold"></i> Property information</h3></div>
+                        <div class="row">
+                            <div class="col-md-6 ls-form-group">
+                                <label>Property name</label>
+                                <input type="text" class="form-control" value="LuxuryStay Hospitality - Downtown">
+                            </div>
+                            <div class="col-md-6 ls-form-group">
+                                <label>Star rating</label>
+                                <select class="form-control"><option>5 stars</option><option>4 stars</option></select>
+                            </div>
+                            <div class="col-md-6 ls-form-group">
+                                <label>Address</label>
+                                <input type="text" class="form-control" value="{{HOTEL_ADDRESS}}">
+                            </div>
+                            <div class="col-md-3 ls-form-group">
+                                <label>Phone</label>
+                                <input type="text" class="form-control" value="{{HOTEL_PHONE}}">
+                            </div>
+                            <div class="col-md-3 ls-form-group">
+                                <label>Currency</label>
+                                <select class="form-control"><option>USD ($)</option><option>EUR (&euro;)</option><option>GBP (&pound;)</option></select>
+                            </div>
+                            <div class="col-md-6 ls-form-group">
+                                <label>Check-in time</label>
+                                <input type="text" class="form-control" value="14:00">
+                            </div>
+                            <div class="col-md-6 ls-form-group">
+                                <label>Check-out time</label>
+                                <input type="text" class="form-control" value="12:00">
+                            </div>
+                        </div>
+                        <div style="text-align:right;">
+                            <button class="ls-btn outline sm">Cancel</button>
+                            <button class="ls-btn gold sm">Save Changes</button>
+                        </div>
+                    </div>
+
+                    <div class="ls-card" style="margin-top:22px;">
+                        <div class="ls-card-head"><h3><i class="bi bi-percent text-gold"></i> Taxes &amp; fees</h3></div>
+                        <div class="row">
+                            <div class="col-md-4 ls-form-group">
+                                <label>Room tax (%)</label>
+                                <input type="number" class="form-control" value="10">
+                            </div>
+                            <div class="col-md-4 ls-form-group">
+                                <label>Service charge (%)</label>
+                                <input type="number" class="form-control" value="5">
+                            </div>
+                            <div class="col-md-4 ls-form-group">
+                                <label>City tax ($/night)</label>
+                                <input type="number" class="form-control" value="4">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ls-card" style="margin-top:22px;">
+                        <div class="ls-card-head"><h3><i class="bi bi-plug text-gold"></i> Integrations</h3></div>
+                        <table class="ls-table">
+                            <thead><tr><th>Service</th><th>Purpose</th><th>Status</th><th></th></tr></thead>
+                            <tbody>
+                                <tr><td>Stripe</td><td>Payment processing</td><td><span class="ls-badge success">Connected</span></td><td><button class="ls-btn ghost sm">Configure</button></td></tr>
+                                <tr><td>Booking.com</td><td>Channel manager</td><td><span class="ls-badge success">Connected</span></td><td><button class="ls-btn ghost sm">Configure</button></td></tr>
+                                <tr><td>Twilio SMS</td><td>Guest notifications</td><td><span class="ls-badge warning">Pending</span></td><td><button class="ls-btn ghost sm">Connect</button></td></tr>
+                                <tr><td>Mailgun</td><td>Email delivery</td><td><span class="ls-badge success">Connected</span></td><td><button class="ls-btn ghost sm">Configure</button></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

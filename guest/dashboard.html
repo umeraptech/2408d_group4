@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="My Dashboard - LuxuryStay Guest">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>My Dashboard</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MY STAY</div>
+            <a href="dashboard.html" active><i class="bi bi-house-heart"></i>My Dashboard</a>
+            <a href="bookings.html"><i class="bi bi-calendar-range"></i>Bookings & Stays</a>
+            <div class="ls-nav-section">ACCOUNT</div>
+            <a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Leave Feedback</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-star-fill" style="color:var(--ls-gold-soft);"></i> Gold Member<br>
+            &copy; 2025 LuxuryStay
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">My Dashboard<small>Welcome back, Sarah</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">SB</div>
+            <div>
+                <div class="u-name">Sarah Bennett</div>
+                <div class="u-role">Gold Member</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Welcome back, Sarah</h1><p>Your Gold membership and current stay at a glance.</p></div>
+                <div class="actions">
+                    <a href="../rooms.html" class="ls-btn gold"><i class="bi bi-search"></i> Book a Stay</a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="ls-card" style="background:linear-gradient(135deg, var(--ls-dark), var(--ls-dark-2));color:#fff;">
+                        <small style="color:var(--ls-gold-soft);letter-spacing:2px;">CURRENT STAY</small>
+                        <h3 style="color:#fff;font-size:20px;margin:8px 0;">Royal Suite - Room 501</h3>
+                        <p style="color:#cfd2d8;font-size:13px;margin-bottom:14px;">15 Dec - 18 Dec &middot; 3 nights</p>
+                        <div style="background:rgba(255,255,255,.08);border-radius:8px;padding:12px;margin-bottom:12px;">
+                            <div style="display:flex;justify-content:space-between;font-size:12px;color:#cfd2d8;margin-bottom:4px;"><span>Days until check-in</span><strong style="color:#fff;">6 days</strong></div>
+                            <div style="display:flex;justify-content:space-between;font-size:12px;color:#cfd2d8;"><span>Booking ID</span><strong style="color:#fff;">LS-2025-0847</strong></div>
+                        </div>
+                        <a href="bookings.html" class="ls-btn gold sm w-100">View booking details</a>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row g-3">
+                        <div class="col-md-6"><div class="ls-kpi"><span class="kpi-label">Total Stays</span><div class="kpi-value">14</div><div class="kpi-meta">since 2019</div></div></div>
+                        <div class="col-md-6"><div class="ls-kpi"><span class="kpi-label">Reward Points</span><div class="kpi-value">12,480</div><div class="kpi-meta"><span class="up">+820 this stay</span></div></div></div>
+                        <div class="col-md-6"><div class="ls-kpi"><span class="kpi-label">Membership</span><div class="kpi-value" style="color:var(--ls-gold);">Gold</div><div class="kpi-meta">2,520 pts to Platinum</div></div></div>
+                        <div class="col-md-6"><div class="ls-kpi"><span class="kpi-label">Avg Rating Given</span><div class="kpi-value">4.7&#9733;</div><div class="kpi-meta">12 reviews</div></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4" style="margin-top:22px;">
+                <div class="col-lg-7">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Upcoming stay - 15 Dec 2025</h3></div>
+                        <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;">
+                            <img src="../img/rooms/3.jpg" style="width:160px;height:110px;object-fit:cover;border-radius:10px;">
+                            <div style="flex:1;min-width:200px;">
+                                <h3 style="font-size:18px;">Royal Suite</h3>
+                                <p style="font-size:13px;color:#8a8f99;margin-bottom:8px;">3 nights &middot; 2 adults &middot; $4,218 total</p>
+                                <div style="font-size:12px;color:#555;margin-bottom:8px;"><i class="bi bi-check2 text-gold"></i> Confirmation email sent</div>
+                                <div style="font-size:12px;color:#555;margin-bottom:8px;"><i class="bi bi-check2 text-gold"></i> Concierge will call 24h prior</div>
+                                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                                    <a href="bookings.html" class="ls-btn outline sm">Modify booking</a>
+                                    <a href="feedback.html" class="ls-btn ghost sm">Pre-stay preferences</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Quick services</h3></div>
+                        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:10px;">
+                            <button class="ls-btn outline"><i class="bi bi-cup-hot"></i> Room Service</button>
+                            <button class="ls-btn outline"><i class="bi bi-alarm"></i> Wake-up Call</button>
+                            <button class="ls-btn outline"><i class="bi bi-car-front"></i> Airport Transfer</button>
+                            <button class="ls-btn outline"><i class="bi bi-flower1"></i> Spa Booking</button>
+                            <button class="ls-btn outline"><i class="bi bi-tools"></i> Maintenance</button>
+                            <button class="ls-btn outline"><i class="bi bi-clipboard-check"></i> Late Check-out</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ls-card" style="margin-top:22px;">
+                <div class="ls-card-head"><h3>Recent stays</h3><div class="tools"><a href="bookings.html">All</a></div></div>
+                <table class="ls-table">
+                    <thead><tr><th>Stay</th><th>Room</th><th>Dates</th><th>Amount</th><th>Rating</th></tr></thead>
+                    <tbody>
+                        <tr><td>Royal Suite</td><td>501</td><td>15-18 Dec 2025</td><td>$4,218</td><td><span class="ls-badge muted">Upcoming</span></td></tr>
+                        <tr><td>Executive Suite</td><td>412</td><td>04-07 Nov 2025</td><td>$2,040</td><td><span style="color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td></tr>
+                        <tr><td>Deluxe King</td><td>318</td><td>10-12 Sep 2025</td><td>$840</td><td><span style="color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9734;</span></td></tr>
+                        <tr><td>Royal Suite</td><td>502</td><td>22-26 Jun 2025</td><td>$5,000</td><td><span style="color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9733;</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

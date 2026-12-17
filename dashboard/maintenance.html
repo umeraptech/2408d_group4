@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Maintenance - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Maintenance</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html"><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html"><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html"><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html" active><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html"><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html"><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Maintenance<small>Repair requests</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Maintenance Requests</h1><p>Issues reported by staff or guests.</p></div>
+                <div class="actions">
+                    <button class="ls-btn gold"><i class="bi bi-plus-lg"></i> Log Request</button>
+                </div>
+            </div>
+
+            <div class="ls-kpi-grid"><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Open</span><span class="kpi-icon"><i class="bi bi-tools"></i></span></div>
+            <div class="kpi-value">3</div>
+            <div class="kpi-meta"><span class="up">&#9650; needs attention</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">In Progress</span><span class="kpi-icon"><i class="bi bi-wrench"></i></span></div>
+            <div class="kpi-value">5</div>
+            <div class="kpi-meta"><span class="up">&#9650; being fixed</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Resolved (MTD)</span><span class="kpi-icon"><i class="bi bi-check2-circle"></i></span></div>
+            <div class="kpi-value">47</div>
+            <div class="kpi-meta"><span class="up">&#9650; +12 vs last</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Resolution</span><span class="kpi-icon"><i class="bi bi-clock"></i></span></div>
+            <div class="kpi-value">2.4h</div>
+            <div class="kpi-meta"><span class="up">&#9650; -18m faster</span> vs last month</div>
+        </div></div>
+
+            <div class="ls-filter" style="margin-top:22px;">
+                <input class="ls-input" placeholder="Search by room or description">
+                <select class="ls-input"><option>All priorities</option><option>Urgent</option><option>High</option><option>Medium</option><option>Low</option></select>
+                <select class="ls-input"><option>All statuses</option><option>Open</option><option>In Progress</option><option>Resolved</option></select>
+                <select class="ls-input"><option>All categories</option><option>Electrical</option><option>Plumbing</option><option>HVAC</option><option>Furniture</option></select>
+            </div>
+
+            <div class="ls-card" style="padding:0;">
+                <table class="ls-table">
+                    <thead><tr><th>ID</th><th>Room</th><th>Issue</th><th>Category</th><th>Priority</th><th>Reported</th><th>Assigned To</th><th>Status</th></tr></thead>
+                    <tbody>
+                        <tr><td>MNT-0284</td><td>208</td><td>AC not cooling</td><td>HVAC</td><td><span class="ls-badge danger">Urgent</span></td><td>09:12 today</td><td>Nora Khan</td><td><span class="ls-badge warning">In Progress</span></td></tr>
+                        <tr><td>MNT-0283</td><td>412</td><td>Leaking shower head</td><td>Plumbing</td><td><span class="ls-badge warning">High</span></td><td>08:45 today</td><td>Sam Patel</td><td><span class="ls-badge warning">In Progress</span></td></tr>
+                        <tr><td>MNT-0282</td><td>105</td><td>Bulb replacement</td><td>Electrical</td><td><span class="ls-badge muted">Low</span></td><td>08:10 today</td><td>Unassigned</td><td><span class="ls-badge muted">Open</span></td></tr>
+                        <tr><td>MNT-0281</td><td>502</td><td>Lamp switch faulty</td><td>Electrical</td><td><span class="ls-badge muted">Low</span></td><td>Yesterday</td><td>Nora Khan</td><td><span class="ls-badge success">Resolved</span></td></tr>
+                        <tr><td>MNT-0280</td><td>318</td><td>Window latch stuck</td><td>Furniture</td><td><span class="ls-badge warning">High</span></td><td>Yesterday</td><td>Sam Patel</td><td><span class="ls-badge success">Resolved</span></td></tr>
+                        <tr><td>MNT-0279</td><td>Lobby</td><td>Elevator 2 vibration</td><td>HVAC</td><td><span class="ls-badge danger">Urgent</span></td><td>2 days ago</td><td>Vendor</td><td><span class="ls-badge warning">In Progress</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

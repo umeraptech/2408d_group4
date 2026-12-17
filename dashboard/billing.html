@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Billing & Invoices - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Billing & Invoices</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html"><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html" active><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html"><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html"><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html"><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html"><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Billing & Invoices<small>Revenue & payments</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Billing &amp; Invoices</h1><p>Generate invoices, track payments &amp; services.</p></div>
+                <div class="actions">
+                    <button class="ls-btn outline"><i class="bi bi-printer"></i> Print</button>
+                    <button class="ls-btn gold"><i class="bi bi-plus-lg"></i> New Invoice</button>
+                </div>
+            </div>
+
+            <div class="ls-kpi-grid"><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Revenue (MTD)</span><span class="kpi-icon"><i class="bi bi-cash-stack"></i></span></div>
+            <div class="kpi-value">$982,400</div>
+            <div class="kpi-meta"><span class="up">&#9650; +12.4%</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Outstanding</span><span class="kpi-icon"><i class="bi bi-exclamation-circle"></i></span></div>
+            <div class="kpi-value">$48,200</div>
+            <div class="kpi-meta"><span class="down">&#9660; 14 invoices</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Daily Rate</span><span class="kpi-icon"><i class="bi bi-graph-up"></i></span></div>
+            <div class="kpi-value">$532</div>
+            <div class="kpi-meta"><span class="up">&#9650; +3.2%</span> vs last month</div>
+        </div><div class="ls-kpi">
+            <div class="kpi-top"><span class="kpi-label">Collected Today</span><span class="kpi-icon"><i class="bi bi-check2-circle"></i></span></div>
+            <div class="kpi-value">$48,920</div>
+            <div class="kpi-meta"><span class="up">&#9650; 8 invoices</span> vs last month</div>
+        </div></div>
+
+            <div class="row g-4" style="margin-top:22px;">
+                <div class="col-lg-8">
+                    <div class="ls-card" style="padding:0;">
+                        <div class="ls-card-head" style="padding:18px 22px;margin:0;border-bottom:1px solid var(--ls-line);">
+                            <h3>Recent Invoices</h3>
+                            <div class="tools"><a href="#">View all</a></div>
+                        </div>
+                        <table class="ls-table">
+                            <thead><tr><th>Invoice #</th><th>Guest</th><th>Date</th><th>Amount</th><th>Status</th><th></th></tr></thead>
+                            <tbody>
+                                <tr><td>INV-2025-1247</td><td>Sarah Bennett</td><td>09 Dec</td><td>$4,218</td><td><span class="ls-badge success">Paid</span></td><td><a href="#" class="ls-btn ghost sm">View</a></td></tr>
+                                <tr><td>INV-2025-1246</td><td>Daniel Kim</td><td>09 Dec</td><td>$1,260</td><td><span class="ls-badge warning">Pending</span></td><td><a href="#" class="ls-btn ghost sm">View</a></td></tr>
+                                <tr><td>INV-2025-1245</td><td>Maria Rossi</td><td>05 Dec</td><td>$1,900</td><td><span class="ls-badge success">Paid</span></td><td><a href="#" class="ls-btn ghost sm">View</a></td></tr>
+                                <tr><td>INV-2025-1244</td><td>James Liu</td><td>04 Dec</td><td>$2,720</td><td><span class="ls-badge danger">Overdue</span></td><td><a href="#" class="ls-btn ghost sm">View</a></td></tr>
+                                <tr><td>INV-2025-1243</td><td>Aiko Tanaka</td><td>02 Dec</td><td>$5,000</td><td><span class="ls-badge success">Paid</span></td><td><a href="#" class="ls-btn ghost sm">View</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Invoice INV-2025-1247</h3></div>
+                        <p style="font-size:13px;color:#8a8f99;">Sarah Bennett - Royal Suite, 3 nights</p>
+                        <div class="invoice-summary" style="grid-template-columns:1fr;">
+                            <div><div class="lbl">Subtotal</div><div class="val">$3,750</div></div>
+                            <div><div class="lbl">Minibar &amp; Spa</div><div class="val">$286</div></div>
+                            <div><div class="lbl">Taxes &amp; service</div><div class="val">$182</div></div>
+                            <div><div class="lbl">Total</div><div class="val" style="color:var(--ls-gold);">$4,218</div></div>
+                        </div>
+                        <div style="display:flex;gap:8px;">
+                            <button class="ls-btn gold sm w-100"><i class="bi bi-send"></i> Email</button>
+                            <button class="ls-btn outline sm w-100"><i class="bi bi-printer"></i> Print</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

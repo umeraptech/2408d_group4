@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Housekeeping - LuxuryStay HMS">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Housekeeping</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MAIN</div>
+            <a href="index.html"><i class="bi bi-speedometer2"></i>Dashboard</a>
+            <a href="reservations.html"><i class="bi bi-calendar-check"></i>Reservations<span class="badge">24</span></a>
+            <a href="rooms.html"><i class="bi bi-door-closed"></i>Rooms</a>
+            <div class="ls-nav-section">MANAGEMENT</div>
+            <a href="guests.html"><i class="bi bi-people"></i>Guests</a>
+            <a href="staff.html"><i class="bi bi-person-badge"></i>Staff</a>
+            <a href="billing.html"><i class="bi bi-receipt"></i>Billing & Invoices</a>
+            <div class="ls-nav-section">OPERATIONS</div>
+            <a href="housekeeping.html" active><i class="bi bi-brush"></i>Housekeeping<span class="badge">12</span></a>
+            <a href="maintenance.html"><i class="bi bi-tools"></i>Maintenance<span class="badge">3</span></a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Feedback</a>
+            <div class="ls-nav-section">INSIGHTS</div>
+            <a href="reports.html"><i class="bi bi-bar-chart-line"></i>Reports</a>
+            <a href="settings.html"><i class="bi bi-gear"></i>Settings</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-shield-check"></i> Role-based access control<br>
+            &copy; 2025 LuxuryStay HMS
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Housekeeping<small>Cleaning schedule</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">AM</div>
+            <div>
+                <div class="u-name">Alex Morgan</div>
+                <div class="u-role">Administrator</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Housekeeping</h1><p>Schedule cleaning tasks &amp; report issues.</p></div>
+                <div class="actions">
+                    <button class="ls-btn outline"><i class="bi bi-calendar-week"></i> Schedule</button>
+                    <button class="ls-btn gold"><i class="bi bi-plus-lg"></i> Assign Task</button>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6"><div class="ls-kpi"><span class="kpi-label">Pending</span><div class="kpi-value">12</div><div class="kpi-meta">rooms awaiting clean</div></div></div>
+                <div class="col-lg-3 col-md-6"><div class="ls-kpi"><span class="kpi-label">In Progress</span><div class="kpi-value">5</div><div class="kpi-meta">currently being cleaned</div></div></div>
+                <div class="col-lg-3 col-md-6"><div class="ls-kpi"><span class="kpi-label">Completed</span><div class="kpi-value">31</div><div class="kpi-meta">done today</div></div></div>
+                <div class="col-lg-3 col-md-6"><div class="ls-kpi"><span class="kpi-label">Avg Time</span><div class="kpi-value">38m</div><div class="kpi-meta">per checkout clean</div></div></div>
+            </div>
+
+            <div class="row g-4" style="margin-top:22px;">
+                <div class="col-lg-8">
+                    <div class="ls-card" style="padding:0;">
+                        <div class="ls-card-head" style="padding:18px 22px;margin:0;border-bottom:1px solid var(--ls-line);">
+                            <h3>Today's cleaning tasks</h3>
+                        </div>
+                        <table class="ls-table">
+                            <thead><tr><th>Room</th><th>Type</th><th>Priority</th><th>Assigned To</th><th>Status</th><th></th></tr></thead>
+                            <tbody>
+                                <tr><td>412</td><td>Checkout clean</td><td><span class="ls-badge danger">High</span></td><td>Rafael Costa</td><td><span class="ls-badge warning">In progress</span></td><td><button class="ls-btn ghost sm">Complete</button></td></tr>
+                                <tr><td>105</td><td>Checkout clean</td><td><span class="ls-badge warning">Medium</span></td><td>Lena Park</td><td><span class="ls-badge muted">Pending</span></td><td><button class="ls-btn ghost sm">Start</button></td></tr>
+                                <tr><td>208</td><td>Service clean</td><td><span class="ls-badge muted">Low</span></td><td>Unassigned</td><td><span class="ls-badge muted">Pending</span></td><td><button class="ls-btn ghost sm">Assign</button></td></tr>
+                                <tr><td>220</td><td>Checkout clean</td><td><span class="ls-badge warning">Medium</span></td><td>Lena Park</td><td><span class="ls-badge success">Completed</span></td><td><button class="ls-btn ghost sm">View</button></td></tr>
+                                <tr><td>318</td><td>Turndown</td><td><span class="ls-badge muted">Low</span></td><td>Evening team</td><td><span class="ls-badge info">Scheduled 18:00</span></td><td><button class="ls-btn ghost sm">View</button></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Team workload</h3></div>
+                        <div style="font-size:13px;">
+                            <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ls-line);"><span>Rafael Costa</span><strong>4 / 6</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ls-line);"><span>Lena Park</span><strong>3 / 8</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ls-line);"><span>Maya Singh</span><strong>5 / 6</strong></div>
+                            <div style="display:flex;justify-content:space-between;padding:8px 0;"><span>Evening team</span><strong>2 / 10</strong></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

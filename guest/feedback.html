@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Leave Feedback - LuxuryStay Guest">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>Leave Feedback</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MY STAY</div>
+            <a href="dashboard.html"><i class="bi bi-house-heart"></i>My Dashboard</a>
+            <a href="bookings.html"><i class="bi bi-calendar-range"></i>Bookings & Stays</a>
+            <div class="ls-nav-section">ACCOUNT</div>
+            <a href="profile.html"><i class="bi bi-person-circle"></i>Profile</a>
+            <a href="feedback.html" active><i class="bi bi-star"></i>Leave Feedback</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-star-fill" style="color:var(--ls-gold-soft);"></i> Gold Member<br>
+            &copy; 2025 LuxuryStay
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">Leave Feedback<small>Rate your stay</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">SB</div>
+            <div>
+                <div class="u-name">Sarah Bennett</div>
+                <div class="u-role">Gold Member</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>Leave Feedback</h1><p>Your insights help us craft better stays.</p></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Rate your recent stay</h3></div>
+                        <div style="background:var(--ls-cream);border-radius:10px;padding:16px;margin-bottom:18px;">
+                            <strong>Executive Suite - Room 412</strong><br>
+                            <small style="color:#8a8f99;">04 - 07 Nov 2025 &middot; LS-2025-0814</small>
+                        </div>
+
+                        <div style="display:grid;grid-template-columns:1fr;gap:14px;">
+                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="font-size:13px;">Overall experience</span>
+                                <div style="font-size:22px;color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="font-size:13px;">Room cleanliness</span>
+                                <div style="font-size:22px;color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="font-size:13px;">Staff friendliness</span>
+                                <div style="font-size:22px;color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="font-size:13px;">Food &amp; dining</span>
+                                <div style="font-size:22px;color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="font-size:13px;">Value for money</span>
+                                <div style="font-size:22px;color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;align-items:center;">
+                                <span style="font-size:13px;">Location</span>
+                                <div style="font-size:22px;color:var(--ls-gold);">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            </div>
+                        </div>
+
+                        <div class="ls-divider"></div>
+
+                        <div class="ls-form-group">
+                            <label>Tell us more about your stay</label>
+                            <textarea class="form-control" rows="5" placeholder="What did you love? What could be better?">The Executive Suite was beautifully appointed and the butler service was exceptional. Aurum dinner was a highlight - chef Costa's tasting menu deserves its reputation. The only minor note: minibar pricing felt steep.</textarea>
+                        </div>
+
+                        <div class="ls-form-group">
+                            <label>Would you recommend LuxuryStay to a friend?</label>
+                            <div style="display:flex;gap:10px;">
+                                <label style="font-size:13px;"><input type="radio" name="rec" checked> Yes, definitely</label>
+                                <label style="font-size:13px;"><input type="radio" name="rec"> Maybe</label>
+                                <label style="font-size:13px;"><input type="radio" name="rec"> No</label>
+                            </div>
+                        </div>
+
+                        <div style="text-align:right;">
+                            <button class="ls-btn outline">Save Draft</button>
+                            <button class="ls-btn gold"><i class="bi bi-send"></i> Submit Feedback</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Your previous reviews</h3></div>
+                        <div style="border-bottom:1px solid var(--ls-line);padding-bottom:12px;margin-bottom:12px;">
+                            <strong style="font-size:13px;">Royal Suite - Jun 2025</strong>
+                            <div style="color:var(--ls-gold);font-size:14px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p style="font-size:12px;color:#555;">"Perfect anniversary stay - the surprise flowers were a beautiful touch."</p>
+                        </div>
+                        <div style="border-bottom:1px solid var(--ls-line);padding-bottom:12px;margin-bottom:12px;">
+                            <strong style="font-size:13px;">Deluxe King - Sep 2025</strong>
+                            <div style="color:var(--ls-gold);font-size:14px;">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                            <p style="font-size:12px;color:#555;">"Comfortable room, would have liked a quieter floor."</p>
+                        </div>
+                        <div>
+                            <strong style="font-size:13px;">Royal Suite - Dec 2024</strong>
+                            <div style="color:var(--ls-gold);font-size:14px;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                            <p style="font-size:12px;color:#555;">"Outstanding - we will return."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

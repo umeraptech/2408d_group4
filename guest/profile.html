@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="My Profile - LuxuryStay Guest">
+    <meta name="author" content="LuxuryStay Hospitality">
+    <title>My Profile</title>
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon" type="image/x-icon" href="../img/apple-touch-icon-57x57-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="72x72" href="../img/apple-touch-icon-72x72-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="114x114" href="../img/apple-touch-icon-114x114-precomposed.png">
+    <link rel="apple-touch-icon" type="image/x-icon" sizes="144x144" href="../img/apple-touch-icon-144x144-precomposed.png">
+
+    <!-- Google Web Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- BASE CSS -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../css/style.css" rel="stylesheet">
+    <link href="../css/vendors.min.css" rel="stylesheet">
+    <link href="../css/custom.css" rel="stylesheet">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="../css/bs-icon-font/bootstrap-icons.min.css">
+
+    <!-- Preloader fallback (in case jQuery window.load is delayed by external fonts) -->
+    <script>
+      (function() {
+        function hidePreloader() {
+          var p = document.getElementById('preloader');
+          if (p) { p.style.display = 'none'; p.classList.add('loaded'); }
+          var l = document.querySelector('[data-loader]');
+          if (l) l.style.display = 'none';
+        }
+        window.addEventListener('load', function() { setTimeout(hidePreloader, 600); });
+        // Hard fallback - never let the preloader stay up forever
+        setTimeout(hidePreloader, 2500);
+      })();
+    </script>
+</head>
+<body class="dashboard-body">
+    <aside class="ls-sidebar">
+        <div class="ls-brand">
+            <a href="../index.html"><img src="../img/logo_sticky.svg" height="40" alt="LuxuryStay"></a>
+        </div>
+        <nav class="ls-nav">
+            <div class="ls-nav-section">MY STAY</div>
+            <a href="dashboard.html"><i class="bi bi-house-heart"></i>My Dashboard</a>
+            <a href="bookings.html"><i class="bi bi-calendar-range"></i>Bookings & Stays</a>
+            <div class="ls-nav-section">ACCOUNT</div>
+            <a href="profile.html" active><i class="bi bi-person-circle"></i>Profile</a>
+            <a href="feedback.html"><i class="bi bi-star"></i>Leave Feedback</a>
+        </nav>
+        <div class="ls-side-foot">
+            <i class="bi bi-star-fill" style="color:var(--ls-gold-soft);"></i> Gold Member<br>
+            &copy; 2025 LuxuryStay
+        </div>
+    </aside>
+    <div class="ls-sidebar-overlay"></div>
+    <header class="ls-topbar">
+        <button class="ls-burger" type="button"><i class="bi bi-list"></i></button>
+        <div class="ls-page-title">My Profile<small>Account & preferences</small></div>
+        <div class="ls-search">
+            <i class="bi bi-search"></i>
+            <input type="text" placeholder="Search guests, rooms, bookings...">
+        </div>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-bell"></i><span class="dot"></span></button>
+        <button class="ls-icon-btn" type="button"><i class="bi bi-envelope"></i></button>
+        <div class="ls-user">
+            <div class="avatar">SB</div>
+            <div>
+                <div class="u-name">Sarah Bennett</div>
+                <div class="u-role">Gold Member</div>
+            </div>
+            <i class="bi bi-chevron-down" style="font-size:12px;color:var(--ls-muted);"></i>
+        </div>
+    </header>
+    <main class="ls-main">
+        <div class="ls-content">
+
+            <div class="ls-page-head">
+                <div><h1>My Profile</h1><p>Personal details, preferences &amp; security.</p></div>
+                <div class="actions"><button class="ls-btn gold"><i class="bi bi-check2"></i> Save Changes</button></div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="ls-card" style="text-align:center;">
+                        <div class="avatar" style="width:90px;height:90px;background:var(--ls-gold);color:#fff;margin:0 auto 14px;font-size:32px;">SB</div>
+                        <h3 style="font-size:18px;">Sarah Bennett</h3>
+                        <p style="font-size:13px;color:var(--ls-gold);">Gold Member since 2019</p>
+                        <div style="margin:14px 0;padding:14px;background:var(--ls-cream);border-radius:10px;">
+                            <div style="font-size:11px;color:#8a8f99;letter-spacing:1px;">REWARD POINTS</div>
+                            <div style="font-size:24px;font-weight:700;color:var(--ls-dark);">12,480</div>
+                            <div style="font-size:11px;color:#8a8f99;">2,520 to Platinum</div>
+                        </div>
+                        <div style="height:6px;background:var(--ls-line);border-radius:3px;overflow:hidden;margin-bottom:14px;"><div style="width:83%;height:100%;background:var(--ls-gold);"></div></div>
+                        <button class="ls-btn outline sm w-100"><i class="bi bi-camera"></i> Change Photo</button>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="ls-card">
+                        <div class="ls-card-head"><h3>Personal information</h3></div>
+                        <div class="row">
+                            <div class="col-md-6 ls-form-group"><label>First Name</label><input type="text" class="form-control" value="Sarah"></div>
+                            <div class="col-md-6 ls-form-group"><label>Last Name</label><input type="text" class="form-control" value="Bennett"></div>
+                            <div class="col-md-6 ls-form-group"><label>Email</label><input type="email" class="form-control" value="sarah@email.com"></div>
+                            <div class="col-md-6 ls-form-group"><label>Phone</label><input type="text" class="form-control" value="+1 555 123 4567"></div>
+                            <div class="col-md-6 ls-form-group"><label>Date of Birth</label><input type="date" class="form-control" value="1988-04-12"></div>
+                            <div class="col-md-6 ls-form-group"><label>Country</label><select class="form-control"><option>United States</option><option>United Kingdom</option></select></div>
+                            <div class="col-md-6 ls-form-group"><label>Nationality</label><input type="text" class="form-control" value="American"></div>
+                            <div class="col-md-6 ls-form-group"><label>Preferred Language</label><select class="form-control"><option>English</option><option>French</option><option>Spanish</option></select></div>
+                        </div>
+                    </div>
+
+                    <div class="ls-card" style="margin-top:22px;">
+                        <div class="ls-card-head"><h3>Stay preferences</h3></div>
+                        <div class="row">
+                            <div class="col-md-6 ls-form-group"><label>Preferred Room Type</label><select class="form-control"><option>Royal Suite</option><option>Executive Suite</option><option>Deluxe</option></select></div>
+                            <div class="col-md-6 ls-form-group"><label>Bed Preference</label><select class="form-control"><option>1 King</option><option>2 Single</option></select></div>
+                            <div class="col-md-6 ls-form-group"><label>Floor</label><select class="form-control"><option>High floor</option><option>Low floor</option><option>No preference</option></select></div>
+                            <div class="col-md-6 ls-form-group"><label>Dietary</label><select class="form-control"><option>None</option><option>Vegetarian</option><option>Vegan</option><option>Gluten-free</option></select></div>
+                            <div class="col-12 ls-form-group"><label>Special requests</label><textarea class="form-control" rows="3" placeholder="Quiet room, extra pillows, anniversary surprise...">Anniversary stay - surprise flowers if possible.</textarea></div>
+                        </div>
+                    </div>
+
+                    <div class="ls-card" style="margin-top:22px;">
+                        <div class="ls-card-head"><h3>Security</h3></div>
+                        <div class="row">
+                            <div class="col-md-6 ls-form-group"><label>New Password</label><input type="password" class="form-control" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"></div>
+                            <div class="col-md-6 ls-form-group"><label>Confirm Password</label><input type="password" class="form-control" placeholder="&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;"></div>
+                            <div class="col-12"><label style="font-size:13px;"><input type="checkbox"> Enable two-factor authentication</label></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    
+        </div>
+    </main>
+    <script src="../js/common_scripts.js"></script>
+    <script src="../js/common_functions.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>
